@@ -26,7 +26,7 @@ A JUnit-inspired testing framework for .NET Express editions (2007), built befor
 
 ## Currently
 
-- Leading backend teams at Scope Group (Java, Spring Boot, Kafka, Azure SQL)
+- Leading backend teams at Scope Ratings (Java, Spring Boot, Kafka, Azure SQL)
 - Upgrading `derdiedas` to Spring Boot 3 / Java 21
 - Practising algorithms in Java ([NeetCode 150](https://github.com/dufernandes/neetcode-submissions))
 
